@@ -1,16 +1,31 @@
-## Hi there 👋
+# Vinicius R. Otsuka
 
-<!--
-**VRSKOTS/VRSKOTS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student at Universidade Católica de Brasília, expected to graduate in 2027. Focused on backend development with growing experience in IT support and software testing.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** Python, Java, JavaScript, C
+- **Backend:** Node.js
+- **Frontend:** React
+- **Databases:** MySQL, MongoDB, SQLite
+- **Operating Systems:** Linux, Windows
+
+## Professional Experience
+
+**IT Support & Software Testing**  
+Ministério da Defesa (Brazilian Ministry of Defense)
+
+## Education
+
+**Universidade Católica de Brasília**  
+Bachelor's degree in Software Engineering (expected 2027)
+
+## Languages
+
+- Portuguese: Native
+- English: Advanced
+- Japanese: Intermediate
+
+## Projects
+
+Check out my repositories below to see my work on backend development, software testing exercises, and learning projects.
